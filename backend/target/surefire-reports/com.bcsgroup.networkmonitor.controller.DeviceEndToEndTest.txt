@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.bcsgroup.networkmonitor.controller.DeviceEndToEndTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.659 s -- in com.bcsgroup.networkmonitor.controller.DeviceEndToEndTest

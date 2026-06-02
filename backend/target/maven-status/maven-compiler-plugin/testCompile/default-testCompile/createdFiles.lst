@@ -1,0 +1,13 @@
+com/bcsgroup/networkmonitor/service/DeviceServiceTest$GetDeviceDetail.class
+com/bcsgroup/networkmonitor/controller/DeviceControllerTest$GetDevice.class
+com/bcsgroup/networkmonitor/service/DeviceServiceTest$ListAllDevices.class
+com/bcsgroup/networkmonitor/service/DeviceServiceTest$RegisterDevice.class
+com/bcsgroup/networkmonitor/repository/RepositoryIntegrationTest.class
+com/bcsgroup/networkmonitor/service/DeviceServiceTest.class
+com/bcsgroup/networkmonitor/controller/DeviceEndToEndTest.class
+com/bcsgroup/networkmonitor/controller/DeviceControllerTest$SubmitStatus.class
+com/bcsgroup/networkmonitor/service/DeviceServiceTest$IsStale.class
+com/bcsgroup/networkmonitor/controller/DeviceControllerTest$ListDevices.class
+com/bcsgroup/networkmonitor/controller/DeviceControllerTest$RegisterDevice.class
+com/bcsgroup/networkmonitor/controller/DeviceControllerTest.class
+com/bcsgroup/networkmonitor/service/DeviceServiceTest$SubmitStatusReport.class
